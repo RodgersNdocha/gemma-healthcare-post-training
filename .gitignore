@@ -41,3 +41,4 @@ venv/
 .venv/
 env/
 article.md
+checkpoints/
