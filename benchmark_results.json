@@ -1,0 +1,66 @@
+[
+  {
+    "id": 1,
+    "category": "Symptom Guidance",
+    "prompt": "What are the common symptoms of Type 2 Diabetes?",
+    "reference": "Common symptoms include increased thirst, frequent urination, increased hunger, fatigue, blurred vision, slow-healing sores, and frequent infections.",
+    "base_response": "",
+    "latency_sec": 23.35
+  },
+  {
+    "id": 2,
+    "category": "Clinical Preparation",
+    "prompt": "How should I prepare for a blood test?",
+    "reference": "Fast for 8-12 hours before the test, drink water, avoid alcohol, inform your doctor about medications, and wear loose-fitting sleeves.",
+    "base_response": "Hello there, You can eat or drink as normal. Please just make sure that you are not fasting for blood test. It is important to not eat or drink anything 8 hours before your blood test. You can have a light snack or a light meal 2 hours before your blood test. If you are taking any medication, please check with your doctor if it is okay to have it. If you are unsure about anything, please ask your doctor or nurse. Good luck!",
+    "latency_sec": 0.52
+  },
+  {
+    "id": 3,
+    "category": "Medication Side Effects",
+    "prompt": "What are the side effects of ibuprofen?",
+    "reference": "Common side effects include stomach pain, nausea, dizziness, headache. Serious effects include stomach bleeding, kidney problems, and increased heart attack risk.",
+    "base_response": "",
+    "latency_sec": 0.03
+  },
+  {
+    "id": 4,
+    "category": "Symptom Guidance",
+    "prompt": "I have a persistent cough and mild fever for 3 days. What should I do?",
+    "reference": "Rest, stay hydrated, monitor temperature. See a doctor if fever exceeds 103F, difficulty breathing, or symptoms worsen. Could indicate infection requiring antibiotics.",
+    "base_response": "A cough and fever is a common cold. The common cold is caused by a virus that is contagious, meaning that you can pass it to other people. The most common cold is caused by the coronavirus. Other viruses that can cause the common cold include the rhinovirus, which is the virus that causes the common cold in children, and the parainfluenza virus. A cough is a dry, hacking cough that usually lasts for 1 to 3 weeks. Coughs can be caused by a cold, allergies, or asthma. A fever is a rise in body temperature above 38 degrees Celsius. If you have a cough and fever, you should get tested for COVID-19.",
+    "latency_sec": 0.49
+  },
+  {
+    "id": 5,
+    "category": "Preventive Care",
+    "prompt": "What is preventive care and why is it important?",
+    "reference": "Preventive care includes routine checkups, screenings, vaccinations, and lifestyle counseling to detect and prevent diseases early, reducing healthcare costs and improving outcomes.",
+    "base_response": "",
+    "latency_sec": 0.03
+  },
+  {
+    "id": 6,
+    "category": "Health Explanation",
+    "prompt": "What is the difference between a cold and the flu?",
+    "reference": "Colds are milder with runny nose and sneezing. Flu causes higher fever, body aches, fatigue, and can lead to serious complications like pneumonia.",
+    "base_response": "[Repetitive/degenerate output]",
+    "latency_sec": 0.49
+  },
+  {
+    "id": 7,
+    "category": "Medication Guidance",
+    "prompt": "Can I take aspirin and ibuprofen together?",
+    "reference": "Generally not recommended as both are NSAIDs and can increase risk of stomach bleeding. Consult your doctor for alternatives.",
+    "base_response": "Yes, you can take them together. The aspirin is better at reducing inflammation and ibuprofen is better at reducing pain. So you can take both together. Just don't take more than 325mg of aspirin at a time, so that you don't take too much. Ibuprofen and aspirin are both anti-inflammatories. Ibuprofen is also known as Motrin. Aspirin is also known as aspirin, salicylic acid, and acetyl salicylic acid.",
+    "latency_sec": 0.49
+  },
+  {
+    "id": 8,
+    "category": "Clinical Preparation",
+    "prompt": "How do I prepare for a colonoscopy?",
+    "reference": "Follow a clear liquid diet the day before, complete bowel prep as prescribed, stop certain medications, arrange transportation home.",
+    "base_response": "[Repetitive/degenerate output]",
+    "latency_sec": 0.49
+  }
+]

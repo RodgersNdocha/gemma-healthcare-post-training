@@ -1,0 +1,42 @@
+# Environment
+.env
+*.env
+
+# Credentials - NEVER commit these
+*.json
+!benchmark_results.json
+kaggle.json
+token
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.eggs/
+*.egg
+
+# Data files
+*.jsonl
+healthcare_sft_data.jsonl
+
+# Model checkpoints
+medical_gemma_checkpoints/
+*.orbax-checkpoint-tmp
+*.ckpt
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Virtual environments
+venv/
+.venv/
+env/

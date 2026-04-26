@@ -1,0 +1,51 @@
+# Gemma Healthcare Post-Training - Training Configuration
+# Framework: Tunix (JAX-native, TPU-optimized)
+# TPU: v5litepod-4 (4 chips, mesh 2x2)
+
+# Model configuration
+model_config:
+  model_name: "gemma_2b"
+  model_id: "gemma_2b"
+  model_path: "google/gemma/flax/2b"
+  model_source: "kaggle"
+  model_download_path: "/tmp/models"
+  intermediate_ckpt_dir: "/tmp/intermediate_ckpt/"
+  mesh:
+    shape: "(2,2)"
+    axis_names: "('fsdp','tp')"
+  lora_config:
+    rank: 16
+    alpha: 2.0
+    weight_qtype: "nf4"
+    tile_size: 256
+    module_path: ".*q_einsum|.*kv_einsum|.*gate_proj|.*down_proj|.*up_proj"
+
+# Tokenizer configuration
+tokenizer_config:
+  tokenizer_path: "/tmp/models/models/google/gemma/flax/2b/2/tokenizer.model"
+  tokenizer_type: "sentencepiece"
+  add_bos: true
+  add_eos: true
+
+# Dataset configuration
+dataset_name: "medical"
+batch_size: 4
+max_target_length: 512
+num_train_epochs: 3
+
+# Optimizer configuration
+optimizer_config:
+  opt_type: "adamw"
+  learning_rate: 1e-5
+  weight_decay: 0.1
+  warmup_steps: 10
+  max_grad_norm: 1.0
+  b1: 0.9
+  b2: 0.99
+
+# Training configuration
+training_config:
+  max_steps: 500
+  eval_every_n_steps: 50
+  checkpoint_root_directory: "~/medical_gemma_checkpoints"
+  data_sharding_axis: ["fsdp"]
